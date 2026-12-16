@@ -1,53 +1,74 @@
-# Shopify Theme Portfolio
+# Akipelago: A Custom Shopify Theme
 
-A Shopify theme I'm building to practice and showcase theme development.
-It's based on Shopify's Skeleton theme, and I'm adding my own custom
-sections and features on top of it.
+**Coffee from across the islands.** Akipelago is a playful, branded Shopify storefront for a
+Filipino coffee brand, built on Shopify's Skeleton theme with custom sections, JavaScript, and
+four Shopify APIs.
 
-## About me
-I'm a Senior Technical Support Specialist with hands-on Shopify experience:
-theme customization, Liquid, app blocks and embeds, and third-party
-integrations like reviews and loyalty widgets. This repo is where I'm
-building my development skills on top of that merchant-facing experience.
+> This is a portfolio project. Products, prices, and reviews are demo content.
 
-## Built with
-- Liquid
-- HTML, CSS, and JavaScript
-- Shopify CLI
-- Git and GitHub (feature branches and pull requests)
+## 🔗 Live demo
 
-## What I've built
-- Customized homepage intro: new heading, description, and background color
-- FAQ section: merchant-editable heading, description, and questions using
-  blocks, with an accessible open/close layout (no JavaScript)
-- More custom sections in progress
-- FAQ section: merchant-editable heading, description, and question blocks,
-  with options to open the first question by default and to allow only one
-  question open at a time (JavaScript custom element)
-- Accessibility and quality: Lighthouse Accessibility score of 100 and zero
-  Theme Check offenses (image alt text, heading order, main landmark,
-  labeled icon links, keyboard focus styles, responsive spacing)
-- Hero banner: merchant-editable image, heading, text, and button, with an
-  adjustable overlay, text alignment, and responsive images
-- Featured collection: merchant-selected collection in a responsive grid,
-  with a reusable product card snippet, sale and sold-out badges, and
-  placeholder content for empty states
-- Testimonials: testimonials slider with scroll snap, star ratings, and accessible controls
-- Add to cart: dd product page with variant picker, quantity selector, and AJAX add to cart
-- Cart drawer: slides in after adding to cart, with quantity updates and removal
-  via the Cart API, re-rendered with the Section Rendering API, built on the
-  native dialog element for focus trapping, Escape to close, and accessibility
-- Collection page: AJAX filtering with the Section Rendering API (size, grind,
-  price, availability), sorting, removable filter pills, pagination, and URL
-  history support, with a no-JavaScript fallback
-- Coffee catalog: products with Size and Grind variants, automated collections,
-  and a shared product card stylesheet
-  
-## Local development
-1. Install Shopify CLI
-2. Clone this repo
-3. Run `shopify theme dev --store your-store-name`
-4. Open the preview link shown in the terminal
+**Store:** https://aki-dev-store.myshopify.com
+**Password:** `akipelago2026`
 
-## Credits
-Based on Shopify's Skeleton theme. See LICENSE.md.
+Shopify development stores always require a password. Try filtering the collection, adding a
+coffee to the cart, and searching for "barako."
+
+## ✨ Features
+
+**Storefront**
+- Branded header with announcement bar, navigation, cart count, and a slide-in mobile menu
+- Homepage with hero banner, featured collection, "Our origins" story, testimonials, and FAQ
+- Footer with link columns, newsletter signup, and policy links
+
+**Shopping experience**
+- Collection page with filters (size, grind, price, availability), sorting, and pagination,
+  updating without page reloads
+- Product page with variant picker, quantity selector, and add to cart without reloading
+- Slide-in cart drawer with quantity updates and a free-shipping progress bar
+- Sticky add-to-cart bar on mobile
+- "You may also like" product recommendations
+- Predictive search with instant suggestions, plus a styled search results page
+
+**Merchant-friendly**
+- Brand colors, fonts, and button styles as theme settings, so the whole store updates from one place
+- Every section is editable in the theme editor, with blocks for FAQs, testimonials, origins, and footer links
+
+## 🛠️ Technical highlights
+
+- **Shopify APIs:** Cart API, Section Rendering API, Product Recommendations API, and Predictive Search API
+- **Progressive enhancement:** add to cart, filters, and search all work without JavaScript
+- **Modern JavaScript:** custom elements, `fetch` with `async`/`await`, `IntersectionObserver`,
+  `MutationObserver`, `AbortController`, and browser history for shareable filter URLs
+- **Modern CSS:** design tokens with CSS variables and `color-mix()`, `:has()`, scroll snap,
+  and `@starting-style` animations
+- **Native HTML:** `<dialog>` for the cart drawer and the `popover` attribute for menus and search
+
+## ✅ Quality
+
+| Check | Result |
+|---|---|
+| Lighthouse (mobile, homepage) | Performance 95 · Accessibility 92 · Best Practices 92 · SEO 92 |
+| Theme Check | No offenses |
+| Accessibility | Keyboard navigation, visible focus styles, screen reader labels, and reduced-motion support |
+
+## 🔀 Workflow
+
+Every feature was built on its own branch and merged through a pull request, with focused,
+descriptive commits. See the [pull requests](../../pulls?q=is%3Apr+is%3Aclosed) for the full history.
+
+## 🧰 Built with
+
+Shopify Liquid · HTML · CSS · JavaScript · Shopify CLI · Git and GitHub · Shopify Search & Discovery
+
+## 👤 About me
+
+I'm Achiles (Aki) Calilung, a front-end developer and Shopify specialist with 5 years of
+hands-on experience supporting Shopify merchants.
+
+- Portfolio: https://achilesnikkolo.github.io
+- LinkedIn: https://www.linkedin.com/in/achiles-calilung-28a228208
+
+## 📄 License
+
+Built on Shopify's Skeleton theme. See [LICENSE.md](LICENSE.md).
